@@ -6674,6 +6674,51 @@
                   "value": 1311.3
                 }
               }
+            },
+            {
+              "date": "2026-12-06",
+              "gross_exposure": 12048.16,
+              "kind": "carry_forward",
+              "quality": "carry_forward",
+              "source_date": "2026-12-04",
+              "values": {
+                "cash-cash-equivalents": {
+                  "percent": 46.643803,
+                  "value": 5619.72
+                },
+                "consumer": {
+                  "percent": 5.260554,
+                  "value": 633.8
+                },
+                "financial-technology": {
+                  "percent": 6.440817,
+                  "value": 776.0
+                },
+                "index-funds": {
+                  "percent": 6.04308,
+                  "value": 728.08
+                },
+                "options": {
+                  "percent": 7.990517,
+                  "value": 962.71
+                },
+                "precious-metals": {
+                  "percent": 3.55075,
+                  "value": 427.8
+                },
+                "real-estate": {
+                  "percent": 9.329225,
+                  "value": 1124.0
+                },
+                "regional-banking": {
+                  "percent": 3.857435,
+                  "value": 464.75
+                },
+                "technology": {
+                  "percent": 10.883819,
+                  "value": 1311.3
+                }
+              }
             }
           ],
           "units": "percent_of_gross_marked_value"
@@ -9854,6 +9899,27 @@
                   "value": 4521.34
                 }
               }
+            },
+            {
+              "date": "2026-12-06",
+              "gross_exposure": 12048.16,
+              "kind": "carry_forward",
+              "quality": "carry_forward",
+              "source_date": "2026-12-04",
+              "values": {
+                "high": {
+                  "percent": 12.278242,
+                  "value": 1479.3
+                },
+                "low": {
+                  "percent": 50.194552,
+                  "value": 6047.52
+                },
+                "medium": {
+                  "percent": 37.527206,
+                  "value": 4521.34
+                }
+              }
             }
           ],
           "units": "percent_of_gross_marked_value"
@@ -11015,6 +11081,14 @@
               "quality": "carry_forward",
               "source_date": "2026-12-04",
               "value": 9721.5
+            },
+            {
+              "date": "2026-12-06",
+              "kind": "carry_forward",
+              "market_price": 728.080017,
+              "quality": "carry_forward",
+              "source_date": "2026-12-04",
+              "value": 9721.5
             }
           ],
           "price_basis": "adjusted_close",
@@ -12160,6 +12234,14 @@
             },
             {
               "date": "2026-12-05",
+              "kind": "carry_forward",
+              "market_price": 346.910004,
+              "quality": "carry_forward",
+              "source_date": "2026-12-04",
+              "value": 9322.25
+            },
+            {
+              "date": "2026-12-06",
               "kind": "carry_forward",
               "market_price": 346.910004,
               "quality": "carry_forward",
@@ -13315,6 +13397,14 @@
               "quality": "complete",
               "source_date": "2026-12-05",
               "value": 6664.87
+            },
+            {
+              "date": "2026-12-06",
+              "kind": "daily_close",
+              "market_price": 46408.949219,
+              "quality": "complete",
+              "source_date": "2026-12-06",
+              "value": 7190.18
             }
           ],
           "price_basis": "close",
@@ -14888,6 +14978,17 @@
           "quality": "carry_forward",
           "source_date": "2026-12-04",
           "value": 10800.81
+        },
+        {
+          "cash": 5619.72,
+          "date": "2026-12-06",
+          "forward_filled_symbols": [],
+          "kind": "carry_forward",
+          "position_count": 16,
+          "positions_value": 5181.09,
+          "quality": "carry_forward",
+          "source_date": "2026-12-04",
+          "value": 10800.81
         }
       ]
     }
@@ -14899,7 +15000,7 @@
   "demo": true,
   "failures": [],
   "formation_date": "2026-07-17",
-  "generated_at": "2026-12-06T08:01:45Z",
+  "generated_at": "2026-12-07T08:50:02Z",
   "last_completed_session": "2026-12-04",
   "mark_history": {
     "BULL": [
