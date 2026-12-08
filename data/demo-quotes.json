@@ -1,17 +1,17 @@
 {
   "demo": true,
   "failures": [],
-  "generated_at": "2026-12-08T08:37:43Z",
+  "generated_at": "2026-12-08T20:55:12Z",
   "missing": [],
   "quotes": {
     "BULL": {
-      "as_of": "2026-12-07T21:00:00Z",
-      "price": 3.81,
+      "as_of": "2026-12-08T20:55:10Z",
+      "price": 3.685,
       "quality": "public_delayed",
       "source": "Yahoo Finance chart snapshot"
     },
     "BULL_C10_20261218": {
-      "as_of": "2026-12-07T21:00:00Z",
+      "as_of": "2026-12-08T20:55:10Z",
       "calibrated_volatility": 0.631054,
       "calibration_as_of": "2026-08-21T13:30:00Z",
       "calibration_opening_mark": 0.89,
@@ -27,12 +27,12 @@
       "quality": "model_delayed",
       "risk_free_rate": 0.04,
       "source": "Automatic Black-Scholes estimate from delayed BULL; not an option-market quote",
-      "underlying_price": 3.81,
+      "underlying_price": 3.685,
       "underlying_symbol": "BULL",
-      "valuation_as_of": "2026-12-08T08:37:43Z"
+      "valuation_as_of": "2026-12-08T20:55:12Z"
     },
     "BULL_P10_JAN2027": {
-      "as_of": "2026-12-07T21:00:00Z",
+      "as_of": "2026-12-08T20:55:10Z",
       "calibrated_volatility": 0.63219,
       "calibration_as_of": "2026-07-17T13:30:00Z",
       "calibration_opening_mark": 3.16,
@@ -44,28 +44,28 @@
       "option_symbols": [
         "BULL270115P00010000"
       ],
-      "price": 6.147881,
+      "price": 6.273439,
       "quality": "model_delayed",
       "risk_free_rate": 0.04,
       "source": "Automatic Black-Scholes estimate from delayed BULL; not an option-market quote",
-      "underlying_price": 3.81,
+      "underlying_price": 3.685,
       "underlying_symbol": "BULL",
-      "valuation_as_of": "2026-12-08T08:37:43Z"
+      "valuation_as_of": "2026-12-08T20:55:12Z"
     },
     "IBM": {
-      "as_of": "2026-12-07T21:00:00Z",
-      "price": 268.079987,
+      "as_of": "2026-12-08T20:55:10Z",
+      "price": 286.429993,
       "quality": "public_delayed",
       "source": "Yahoo Finance chart snapshot"
     },
     "INFQ": {
-      "as_of": "2026-12-07T21:00:00Z",
-      "price": 9.05,
+      "as_of": "2026-12-08T20:55:06Z",
+      "price": 8.87,
       "quality": "public_delayed",
       "source": "Yahoo Finance chart snapshot"
     },
     "INFQ_C10_20270115": {
-      "as_of": "2026-12-07T21:00:00Z",
+      "as_of": "2026-12-08T20:55:06Z",
       "calibrated_volatility": 0.73324,
       "calibration_as_of": "2026-10-09T13:30:00Z",
       "calibration_opening_mark": 2.3,
@@ -77,16 +77,16 @@
       "option_symbols": [
         "INFQ270115C00010000"
       ],
-      "price": 0.518224,
+      "price": 0.445699,
       "quality": "model_delayed",
       "risk_free_rate": 0.04,
       "source": "Automatic Black-Scholes estimate from delayed INFQ; not an option-market quote",
-      "underlying_price": 9.05,
+      "underlying_price": 8.87,
       "underlying_symbol": "INFQ",
-      "valuation_as_of": "2026-12-08T08:37:43Z"
+      "valuation_as_of": "2026-12-08T20:55:12Z"
     },
     "INFQ_C10_C17_5_20270115": {
-      "as_of": "2026-12-07T21:00:00Z",
+      "as_of": "2026-12-08T20:55:06Z",
       "calibrated_volatility": 1.255504,
       "calibration_as_of": "2026-07-17T13:30:00Z",
       "calibration_opening_mark": 1.37,
@@ -99,16 +99,16 @@
         "INFQ270115C00010000",
         "INFQ270115C00017500"
       ],
-      "price": 1.022571,
+      "price": 0.942766,
       "quality": "model_delayed",
       "risk_free_rate": 0.04,
       "source": "Automatic Black-Scholes estimate from delayed INFQ; not an option-market quote",
-      "underlying_price": 9.05,
+      "underlying_price": 8.87,
       "underlying_symbol": "INFQ",
-      "valuation_as_of": "2026-12-08T08:37:43Z"
+      "valuation_as_of": "2026-12-08T20:55:12Z"
     },
     "INFQ_C12_5_20270115": {
-      "as_of": "2026-12-07T21:00:00Z",
+      "as_of": "2026-12-08T20:55:06Z",
       "calibrated_volatility": 0.76128,
       "calibration_as_of": "2026-10-09T13:30:00Z",
       "calibration_opening_mark": 1.3,
@@ -120,16 +120,16 @@
       "option_symbols": [
         "INFQ270115C00012500"
       ],
-      "price": 0.121697,
+      "price": 0.09846,
       "quality": "model_delayed",
       "risk_free_rate": 0.04,
       "source": "Automatic Black-Scholes estimate from delayed INFQ; not an option-market quote",
-      "underlying_price": 9.05,
+      "underlying_price": 8.87,
       "underlying_symbol": "INFQ",
-      "valuation_as_of": "2026-12-08T08:37:43Z"
+      "valuation_as_of": "2026-12-08T20:55:12Z"
     },
     "INFQ_C25_20270115": {
-      "as_of": "2026-12-07T21:00:00Z",
+      "as_of": "2026-12-08T20:55:06Z",
       "calibrated_volatility": 1.260822,
       "calibration_as_of": "2026-07-17T13:30:00Z",
       "calibration_opening_mark": 0.75,
@@ -141,16 +141,16 @@
       "option_symbols": [
         "INFQ270115C00025000"
       ],
-      "price": 0.013257,
+      "price": 0.010621,
       "quality": "model_delayed",
       "risk_free_rate": 0.04,
       "source": "Automatic Black-Scholes estimate from delayed INFQ; not an option-market quote",
-      "underlying_price": 9.05,
+      "underlying_price": 8.87,
       "underlying_symbol": "INFQ",
-      "valuation_as_of": "2026-12-08T08:37:43Z"
+      "valuation_as_of": "2026-12-08T20:55:12Z"
     },
     "INFQ_C7_5_C15_20270617": {
-      "as_of": "2026-12-07T21:00:00Z",
+      "as_of": "2026-12-08T20:55:06Z",
       "calibrated_volatility": 0.882258,
       "calibration_as_of": "2026-10-09T13:30:00Z",
       "calibration_opening_mark": 2.78,
@@ -163,71 +163,71 @@
         "INFQ270617C00007500",
         "INFQ270617C00015000"
       ],
-      "price": 2.086635,
+      "price": 2.012774,
       "quality": "model_delayed",
       "risk_free_rate": 0.04,
       "source": "Automatic Black-Scholes estimate from delayed INFQ; not an option-market quote",
-      "underlying_price": 9.05,
+      "underlying_price": 8.87,
       "underlying_symbol": "INFQ",
-      "valuation_as_of": "2026-12-08T08:37:43Z"
+      "valuation_as_of": "2026-12-08T20:55:12Z"
     },
     "IVR": {
-      "as_of": "2026-12-07T21:00:00Z",
-      "price": 5.39,
+      "as_of": "2026-12-08T20:55:09Z",
+      "price": 5.305,
       "quality": "public_delayed",
       "source": "Yahoo Finance chart snapshot"
     },
     "NVDA": {
-      "as_of": "2026-12-07T21:00:00Z",
-      "price": 130.869995,
+      "as_of": "2026-12-08T20:55:10Z",
+      "price": 130.220001,
       "quality": "public_delayed",
       "source": "Yahoo Finance chart snapshot"
     },
     "PHYS": {
-      "as_of": "2026-12-07T21:00:00Z",
-      "price": 28.469999,
+      "as_of": "2026-12-08T20:55:11Z",
+      "price": 28.325001,
       "quality": "public_delayed",
       "source": "Yahoo Finance chart snapshot"
     },
     "PLTR": {
-      "as_of": "2026-12-07T21:00:00Z",
-      "price": 177.559998,
+      "as_of": "2026-12-08T20:55:10Z",
+      "price": 184.725006,
       "quality": "public_delayed",
       "source": "Yahoo Finance chart snapshot"
     },
     "QBTS": {
-      "as_of": "2026-12-07T21:00:00Z",
-      "price": 9.86,
+      "as_of": "2026-12-08T20:55:05Z",
+      "price": 9.74,
       "quality": "public_delayed",
       "source": "Yahoo Finance chart snapshot"
     },
     "SGOV": {
-      "as_of": "2026-12-07T21:00:00Z",
-      "price": 100.470001,
+      "as_of": "2026-12-08T20:55:09Z",
+      "price": 100.480003,
       "quality": "public_delayed",
       "source": "Yahoo Finance chart snapshot"
     },
     "SPY": {
-      "as_of": "2026-12-07T21:00:00Z",
-      "price": 721.140015,
+      "as_of": "2026-12-08T20:55:10Z",
+      "price": 725.247498,
       "quality": "public_delayed",
       "source": "Yahoo Finance chart snapshot"
     },
     "TMP": {
-      "as_of": "2026-12-07T21:00:00Z",
-      "price": 91.379997,
+      "as_of": "2026-12-08T20:54:00Z",
+      "price": 91.735001,
       "quality": "public_delayed",
       "source": "Yahoo Finance chart snapshot"
     },
     "TSSI": {
-      "as_of": "2026-12-07T21:00:00Z",
-      "price": 4.59,
+      "as_of": "2026-12-08T20:55:05Z",
+      "price": 4.55,
       "quality": "public_delayed",
       "source": "Yahoo Finance chart snapshot"
     },
     "WMT": {
-      "as_of": "2026-12-07T21:00:00Z",
-      "price": 125.720001,
+      "as_of": "2026-12-08T20:55:10Z",
+      "price": 126.510002,
       "quality": "public_delayed",
       "source": "Yahoo Finance chart snapshot"
     }
