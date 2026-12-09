@@ -3,7 +3,7 @@
   "accounts": {
     "ahub": {
       "analytics": {
-        "as_of": "2026-12-07",
+        "as_of": "2026-12-08",
         "contributors": [
           {
             "id": "infq",
@@ -16,14 +16,14 @@
               "INFQ_C7_5_C15_20270617"
             ],
             "label": "INFQ Strategies",
-            "market_value": 302.3,
-            "portfolio_contribution_pct": 18.5787,
+            "market_value": 280.6,
+            "portfolio_contribution_pct": 18.3596,
             "realized_pnl": 2220.0,
-            "return_pct": 47.0649,
+            "return_pct": 46.5097,
             "risk_level": "high",
-            "total_pnl": 1839.3,
+            "total_pnl": 1817.6,
             "tracked_basis": 3908.0,
-            "unrealized_pnl": -380.7
+            "unrealized_pnl": -402.4
           },
           {
             "id": "pltr",
@@ -32,30 +32,14 @@
               "PLTR"
             ],
             "label": "PLTR \u00b7 Palantir",
-            "market_value": 710.24,
-            "portfolio_contribution_pct": 1.8081,
+            "market_value": 737.68,
+            "portfolio_contribution_pct": 2.0853,
             "realized_pnl": 0.0,
-            "return_pct": 33.6948,
+            "return_pct": 38.86,
             "risk_level": "medium",
-            "total_pnl": 179.0,
+            "total_pnl": 206.44,
             "tracked_basis": 531.24,
-            "unrealized_pnl": 179.0
-          },
-          {
-            "id": "wmt",
-            "income": 1.24,
-            "instrument_ids": [
-              "WMT"
-            ],
-            "label": "WMT \u00b7 Walmart",
-            "market_value": 628.6,
-            "portfolio_contribution_pct": 0.5868,
-            "realized_pnl": 0.0,
-            "return_pct": 10.16,
-            "risk_level": "medium",
-            "total_pnl": 58.09,
-            "tracked_basis": 571.75,
-            "unrealized_pnl": 56.85
+            "unrealized_pnl": 206.44
           },
           {
             "id": "ibm",
@@ -64,14 +48,30 @@
               "IBM"
             ],
             "label": "IBM",
-            "market_value": 268.08,
-            "portfolio_contribution_pct": 0.5661,
+            "market_value": 286.19,
+            "portfolio_contribution_pct": 0.749,
             "realized_pnl": 0.0,
-            "return_pct": 26.22,
+            "return_pct": 34.6933,
             "risk_level": "medium",
-            "total_pnl": 56.04,
+            "total_pnl": 74.15,
             "tracked_basis": 213.73,
-            "unrealized_pnl": 54.35
+            "unrealized_pnl": 72.46
+          },
+          {
+            "id": "wmt",
+            "income": 1.24,
+            "instrument_ids": [
+              "WMT"
+            ],
+            "label": "WMT \u00b7 Walmart",
+            "market_value": 631.55,
+            "portfolio_contribution_pct": 0.6166,
+            "realized_pnl": 0.0,
+            "return_pct": 10.676,
+            "risk_level": "medium",
+            "total_pnl": 61.04,
+            "tracked_basis": 571.75,
+            "unrealized_pnl": 59.8
           },
           {
             "id": "sgov",
@@ -128,14 +128,14 @@
               "SPY"
             ],
             "label": "SPY \u00b7 S&P 500 ETF",
-            "market_value": 721.14,
-            "portfolio_contribution_pct": -0.2476,
+            "market_value": 724.36,
+            "portfolio_contribution_pct": -0.2151,
             "realized_pnl": 0.0,
-            "return_pct": -3.2871,
+            "return_pct": -2.8552,
             "risk_level": "medium",
-            "total_pnl": -24.51,
+            "total_pnl": -21.29,
             "tracked_basis": 745.65,
-            "unrealized_pnl": -24.51
+            "unrealized_pnl": -21.29
           },
           {
             "id": "phys",
@@ -144,14 +144,14 @@
               "PHYS"
             ],
             "label": "PHYS \u00b7 Physical Gold Trust",
-            "market_value": 427.05,
-            "portfolio_contribution_pct": -0.2788,
+            "market_value": 424.65,
+            "portfolio_contribution_pct": -0.303,
             "realized_pnl": 0.0,
-            "return_pct": -6.0706,
+            "return_pct": -6.5985,
             "risk_level": "low",
-            "total_pnl": -27.6,
+            "total_pnl": -30.0,
             "tracked_basis": 454.65,
-            "unrealized_pnl": -27.6
+            "unrealized_pnl": -30.0
           },
           {
             "id": "tmp",
@@ -160,14 +160,14 @@
               "TMP"
             ],
             "label": "TMP \u00b7 Tompkins Financial",
-            "market_value": 456.9,
-            "portfolio_contribution_pct": -0.3343,
+            "market_value": 457.3,
+            "portfolio_contribution_pct": -0.3303,
             "realized_pnl": 0.0,
-            "return_pct": -6.7551,
+            "return_pct": -6.6735,
             "risk_level": "medium",
-            "total_pnl": -33.1,
+            "total_pnl": -32.7,
             "tracked_basis": 490.0,
-            "unrealized_pnl": -33.1
+            "unrealized_pnl": -32.7
           },
           {
             "id": "nvda",
@@ -176,14 +176,14 @@
               "NVDA"
             ],
             "label": "NVDA \u00b7 NVIDIA",
-            "market_value": 130.87,
-            "portfolio_contribution_pct": -0.7491,
+            "market_value": 129.86,
+            "portfolio_contribution_pct": -0.7593,
             "realized_pnl": 0.0,
-            "return_pct": -36.1263,
+            "return_pct": -36.6183,
             "risk_level": "medium",
-            "total_pnl": -74.16,
+            "total_pnl": -75.17,
             "tracked_basis": 205.28,
-            "unrealized_pnl": -74.41
+            "unrealized_pnl": -75.42
           },
           {
             "id": "qbts",
@@ -192,14 +192,14 @@
               "QBTS"
             ],
             "label": "QBTS \u00b7 D-Wave Quantum",
-            "market_value": 197.2,
-            "portfolio_contribution_pct": -1.4485,
+            "market_value": 194.4,
+            "portfolio_contribution_pct": -1.4768,
             "realized_pnl": 0.0,
-            "return_pct": -42.1022,
+            "return_pct": -42.9243,
             "risk_level": "medium",
-            "total_pnl": -143.4,
+            "total_pnl": -146.2,
             "tracked_basis": 340.6,
-            "unrealized_pnl": -143.4
+            "unrealized_pnl": -146.2
           },
           {
             "id": "ivr",
@@ -208,14 +208,14 @@
               "IVR"
             ],
             "label": "IVR \u00b7 Invesco Mortgage Capital",
-            "market_value": 1078.0,
-            "portfolio_contribution_pct": -2.7979,
+            "market_value": 1066.0,
+            "portfolio_contribution_pct": -2.9191,
             "realized_pnl": 0.0,
-            "return_pct": -20.0864,
+            "return_pct": -20.9566,
             "risk_level": "high",
-            "total_pnl": -276.99,
+            "total_pnl": -288.99,
             "tracked_basis": 1378.99,
-            "unrealized_pnl": -300.99
+            "unrealized_pnl": -312.99
           },
           {
             "id": "bull",
@@ -225,14 +225,14 @@
               "BULL_P10_JAN2027"
             ],
             "label": "BULL \u00b7 Webull",
-            "market_value": 147.26,
-            "portfolio_contribution_pct": -8.3509,
+            "market_value": 108.16,
+            "portfolio_contribution_pct": -8.7459,
             "realized_pnl": 150.0,
-            "return_pct": -31.5548,
+            "return_pct": -33.0475,
             "risk_level": "medium",
-            "total_pnl": -826.74,
+            "total_pnl": -865.84,
             "tracked_basis": 2620.0,
-            "unrealized_pnl": -976.74
+            "unrealized_pnl": -1015.84
           }
         ],
         "exposure_history": {
@@ -6764,6 +6764,51 @@
                   "value": 1306.39
                 }
               }
+            },
+            {
+              "date": "2026-12-08",
+              "gross_exposure": 11935.64,
+              "kind": "session_close",
+              "quality": "complete",
+              "source_date": "2026-12-08",
+              "values": {
+                "cash-cash-equivalents": {
+                  "percent": 47.08354,
+                  "value": 5619.72
+                },
+                "consumer": {
+                  "percent": 5.291298,
+                  "value": 631.55
+                },
+                "financial-technology": {
+                  "percent": 6.166408,
+                  "value": 736.0
+                },
+                "index-funds": {
+                  "percent": 6.068885,
+                  "value": 724.36
+                },
+                "options": {
+                  "percent": 7.774414,
+                  "value": 927.93
+                },
+                "precious-metals": {
+                  "percent": 3.557833,
+                  "value": 424.65
+                },
+                "real-estate": {
+                  "percent": 8.931238,
+                  "value": 1066.0
+                },
+                "regional-banking": {
+                  "percent": 3.831384,
+                  "value": 457.3
+                },
+                "technology": {
+                  "percent": 11.295,
+                  "value": 1348.13
+                }
+              }
             }
           ],
           "units": "percent_of_gross_marked_value"
@@ -6934,11 +6979,11 @@
           }
         ],
         "reconciliation": {
-          "attributed_pnl": 763.36,
-          "explained_change": 787.36,
+          "attributed_pnl": 736.47,
+          "explained_change": 760.47,
           "external_flows": 0.0,
-          "latest_nav": 10687.36,
-          "nav_change": 787.36,
+          "latest_nav": 10660.47,
+          "nav_change": 760.47,
           "opening_nav": 9900.0,
           "residual": 0.0,
           "unattributed_pnl": 24.0
@@ -9986,6 +10031,27 @@
                   "value": 4489.77
                 }
               }
+            },
+            {
+              "date": "2026-12-08",
+              "gross_exposure": 11935.64,
+              "kind": "session_close",
+              "quality": "complete",
+              "source_date": "2026-12-08",
+              "values": {
+                "high": {
+                  "percent": 11.445401,
+                  "value": 1366.08
+                },
+                "low": {
+                  "percent": 50.641375,
+                  "value": 6044.38
+                },
+                "medium": {
+                  "percent": 37.913224,
+                  "value": 4525.18
+                }
+              }
             }
           ],
           "units": "percent_of_gross_marked_value"
@@ -11163,6 +11229,14 @@
               "quality": "complete",
               "source_date": "2026-12-07",
               "value": 9628.83
+            },
+            {
+              "date": "2026-12-08",
+              "kind": "daily_close",
+              "market_price": 724.359985,
+              "quality": "complete",
+              "source_date": "2026-12-08",
+              "value": 9671.83
             }
           ],
           "price_basis": "adjusted_close",
@@ -12329,6 +12403,14 @@
               "quality": "complete",
               "source_date": "2026-12-07",
               "value": 9308.0
+            },
+            {
+              "date": "2026-12-08",
+              "kind": "daily_close",
+              "market_price": 344.609985,
+              "quality": "complete",
+              "source_date": "2026-12-08",
+              "value": 9260.44
             }
           ],
           "price_basis": "adjusted_close",
@@ -13495,6 +13577,14 @@
               "quality": "complete",
               "source_date": "2026-12-07",
               "value": 7344.26
+            },
+            {
+              "date": "2026-12-08",
+              "kind": "daily_close",
+              "market_price": 47297.519531,
+              "quality": "complete",
+              "source_date": "2026-12-08",
+              "value": 7327.85
             }
           ],
           "price_basis": "close",
@@ -15090,6 +15180,17 @@
           "quality": "complete",
           "source_date": "2026-12-07",
           "value": 10687.36
+        },
+        {
+          "cash": 5619.72,
+          "date": "2026-12-08",
+          "forward_filled_symbols": [],
+          "kind": "session_close",
+          "position_count": 16,
+          "positions_value": 5040.75,
+          "quality": "complete",
+          "source_date": "2026-12-08",
+          "value": 10660.47
         }
       ]
     }
@@ -15101,8 +15202,8 @@
   "demo": true,
   "failures": [],
   "formation_date": "2026-07-17",
-  "generated_at": "2026-12-08T11:11:13Z",
-  "last_completed_session": "2026-12-07",
+  "generated_at": "2026-12-09T11:54:17Z",
+  "last_completed_session": "2026-12-08",
   "mark_history": {
     "BULL": [
       {
@@ -15628,6 +15729,11 @@
       {
         "date": "2026-12-07",
         "price": 3.81,
+        "source": "yahoo"
+      },
+      {
+        "date": "2026-12-08",
+        "price": 3.68,
         "source": "yahoo"
       }
     ],
@@ -16156,6 +16262,11 @@
         "date": "2026-12-07",
         "price": 268.079987,
         "source": "yahoo"
+      },
+      {
+        "date": "2026-12-08",
+        "price": 286.190002,
+        "source": "yahoo"
       }
     ],
     "INFQ": [
@@ -16682,6 +16793,11 @@
       {
         "date": "2026-12-07",
         "price": 9.05,
+        "source": "yahoo"
+      },
+      {
+        "date": "2026-12-08",
+        "price": 8.86,
         "source": "yahoo"
       }
     ],
@@ -17210,6 +17326,11 @@
         "date": "2026-12-07",
         "price": 5.39,
         "source": "yahoo"
+      },
+      {
+        "date": "2026-12-08",
+        "price": 5.33,
+        "source": "yahoo"
       }
     ],
     "NVDA": [
@@ -17736,6 +17857,11 @@
       {
         "date": "2026-12-07",
         "price": 130.869995,
+        "source": "yahoo"
+      },
+      {
+        "date": "2026-12-08",
+        "price": 129.860001,
         "source": "yahoo"
       }
     ],
@@ -18264,6 +18390,11 @@
         "date": "2026-12-07",
         "price": 28.469999,
         "source": "yahoo"
+      },
+      {
+        "date": "2026-12-08",
+        "price": 28.309999,
+        "source": "yahoo"
       }
     ],
     "PLTR": [
@@ -18790,6 +18921,11 @@
       {
         "date": "2026-12-07",
         "price": 177.559998,
+        "source": "yahoo"
+      },
+      {
+        "date": "2026-12-08",
+        "price": 184.419998,
         "source": "yahoo"
       }
     ],
@@ -19318,6 +19454,11 @@
         "date": "2026-12-07",
         "price": 9.86,
         "source": "yahoo"
+      },
+      {
+        "date": "2026-12-08",
+        "price": 9.72,
+        "source": "yahoo"
       }
     ],
     "SGOV": [
@@ -19844,6 +19985,11 @@
       {
         "date": "2026-12-07",
         "price": 100.470001,
+        "source": "yahoo"
+      },
+      {
+        "date": "2026-12-08",
+        "price": 100.489998,
         "source": "yahoo"
       }
     ],
@@ -20372,6 +20518,11 @@
         "date": "2026-12-07",
         "price": 721.140015,
         "source": "yahoo"
+      },
+      {
+        "date": "2026-12-08",
+        "price": 724.359985,
+        "source": "yahoo"
       }
     ],
     "TMP": [
@@ -20898,6 +21049,11 @@
       {
         "date": "2026-12-07",
         "price": 91.379997,
+        "source": "yahoo"
+      },
+      {
+        "date": "2026-12-08",
+        "price": 91.459999,
         "source": "yahoo"
       }
     ],
@@ -21426,6 +21582,11 @@
         "date": "2026-12-07",
         "price": 4.59,
         "source": "yahoo"
+      },
+      {
+        "date": "2026-12-08",
+        "price": 4.58,
+        "source": "yahoo"
       }
     ],
     "WMT": [
@@ -21953,6 +22114,11 @@
         "date": "2026-12-07",
         "price": 125.720001,
         "source": "yahoo"
+      },
+      {
+        "date": "2026-12-08",
+        "price": 126.309998,
+        "source": "yahoo"
       }
     ]
   },
@@ -22055,7 +22221,8 @@
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
   ],
   "schema_version": 1,
   "source": "Yahoo Finance daily closes plus the published QSF synthetic ledger and calibrated option models; not an official NAV."
