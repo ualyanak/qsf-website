@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:29:32Z",
+  "generated_at": "2026-12-16T18:16:17Z",
   "methodology": {
     "baseline": "Last available January 2020 observation (displayed as 0%).",
     "benchmark_frequency": "Completed calendar month-end observations plus the latest available delayed observation.",
@@ -1306,8 +1306,8 @@
       "color": "#5da9e9",
       "default_hidden": true,
       "freshness": {
-        "age_minutes_at_check": 629.5,
-        "as_of": "2026-12-15T21:00:00Z",
+        "age_minutes_at_check": 0.0,
+        "as_of": "2026-12-16T18:16:17Z",
         "max_age_minutes": 7200,
         "within_expected_window": true
       },
@@ -1315,9 +1315,9 @@
       "label": "SPY (adjusted)",
       "latest": {
         "kind": "intraday_15m",
-        "market_price": 688.570007,
-        "timestamp": "2026-12-15T21:00:00Z",
-        "value": 135.379
+        "market_price": 692.679993,
+        "timestamp": "2026-12-16T18:16:17Z",
+        "value": 136.7839
       },
       "points": [
         {
@@ -1330,7 +1330,7 @@
           "date": "2020-02-28",
           "kind": "month_end",
           "period": "2020-02",
-          "value": -7.9165
+          "value": -7.9166
         },
         {
           "date": "2020-03-31",
@@ -1414,7 +1414,7 @@
           "date": "2021-04-30",
           "kind": "month_end",
           "period": "2021-04",
-          "value": 32.56
+          "value": 32.5599
         },
         {
           "date": "2021-05-28",
@@ -1450,7 +1450,7 @@
           "date": "2021-10-29",
           "kind": "month_end",
           "period": "2021-10",
-          "value": 46.8321
+          "value": 46.832
         },
         {
           "date": "2021-11-30",
@@ -1480,7 +1480,7 @@
           "date": "2022-03-31",
           "kind": "month_end",
           "period": "2022-03",
-          "value": 45.3565
+          "value": 45.3564
         },
         {
           "date": "2022-04-29",
@@ -1492,7 +1492,7 @@
           "date": "2022-05-31",
           "kind": "month_end",
           "period": "2022-05",
-          "value": 32.898
+          "value": 32.8979
         },
         {
           "date": "2022-06-30",
@@ -1558,7 +1558,7 @@
           "date": "2023-04-28",
           "kind": "month_end",
           "period": "2023-04",
-          "value": 36.1315
+          "value": 36.1314
         },
         {
           "date": "2023-05-31",
@@ -1576,7 +1576,7 @@
           "date": "2023-07-31",
           "kind": "month_end",
           "period": "2023-07",
-          "value": 50.3886
+          "value": 50.3885
         },
         {
           "date": "2023-08-31",
@@ -1594,7 +1594,7 @@
           "date": "2023-10-31",
           "kind": "month_end",
           "period": "2023-10",
-          "value": 37.8675
+          "value": 37.8674
         },
         {
           "date": "2023-11-30",
@@ -1612,7 +1612,7 @@
           "date": "2024-01-31",
           "kind": "month_end",
           "period": "2024-01",
-          "value": 59.8359
+          "value": 59.8358
         },
         {
           "date": "2024-02-29",
@@ -1642,13 +1642,13 @@
           "date": "2024-06-28",
           "kind": "month_end",
           "period": "2024-06",
-          "value": 81.2824
+          "value": 81.2823
         },
         {
           "date": "2024-07-31",
           "kind": "month_end",
           "period": "2024-07",
-          "value": 83.4776
+          "value": 83.4775
         },
         {
           "date": "2024-08-30",
@@ -1714,7 +1714,7 @@
           "date": "2025-06-30",
           "kind": "month_end",
           "period": "2025-06",
-          "value": 108.3723
+          "value": 108.3722
         },
         {
           "date": "2025-07-31",
@@ -1738,13 +1738,13 @@
           "date": "2025-10-31",
           "kind": "month_end",
           "period": "2025-10",
-          "value": 130.6651
+          "value": 130.665
         },
         {
           "date": "2025-11-28",
           "kind": "month_end",
           "period": "2025-11",
-          "value": 131.1149
+          "value": 131.1148
         },
         {
           "date": "2025-12-31",
@@ -1762,19 +1762,19 @@
           "date": "2026-02-27",
           "kind": "month_end",
           "period": "2026-02",
-          "value": 132.6797
+          "value": 132.6796
         },
         {
           "date": "2026-03-31",
           "kind": "month_end",
           "period": "2026-03",
-          "value": 121.1901
+          "value": 121.19
         },
         {
           "date": "2026-04-30",
           "kind": "month_end",
           "period": "2026-04",
-          "value": 144.4267
+          "value": 144.4266
         },
         {
           "date": "2026-05-29",
@@ -1821,7 +1821,7 @@
       ],
       "provenance": {
         "adjustment": "Yahoo adjusted close",
-        "as_of": "2026-12-15T21:00:00Z",
+        "as_of": "2026-12-16T18:16:17Z",
         "live": true,
         "source": "Yahoo Finance chart endpoint",
         "symbol": "SPY"
@@ -1834,8 +1834,8 @@
       "color": "#d6b35a",
       "default_hidden": true,
       "freshness": {
-        "age_minutes_at_check": 629.5,
-        "as_of": "2026-12-15T21:00:00Z",
+        "age_minutes_at_check": 0.0,
+        "as_of": "2026-12-16T18:16:17Z",
         "max_age_minutes": 7200,
         "within_expected_window": true
       },
@@ -1843,9 +1843,9 @@
       "label": "Gold (GLD proxy, adjusted)",
       "latest": {
         "kind": "intraday_15m",
-        "market_price": 339.130005,
-        "timestamp": "2026-12-15T21:00:00Z",
-        "value": 127.1011
+        "market_price": 331.299988,
+        "timestamp": "2026-12-16T18:16:17Z",
+        "value": 121.8576
       },
       "points": [
         {
@@ -2349,7 +2349,7 @@
       ],
       "provenance": {
         "adjustment": "Yahoo adjusted close",
-        "as_of": "2026-12-15T21:00:00Z",
+        "as_of": "2026-12-16T18:16:17Z",
         "live": true,
         "source": "Yahoo Finance chart endpoint",
         "symbol": "GLD"
@@ -2363,7 +2363,7 @@
       "default_hidden": true,
       "freshness": {
         "age_minutes_at_check": 0.1,
-        "as_of": "2026-12-16T07:29:27Z",
+        "as_of": "2026-12-16T18:16:14Z",
         "max_age_minutes": 180,
         "within_expected_window": true
       },
@@ -2371,9 +2371,9 @@
       "label": "Bitcoin (BTC-USD)",
       "latest": {
         "kind": "intraday_15m",
-        "market_price": 44200.398438,
-        "timestamp": "2026-12-16T07:29:27Z",
-        "value": 372.7048
+        "market_price": 42544.609375,
+        "timestamp": "2026-12-16T18:16:14Z",
+        "value": 354.9968
       },
       "points": [
         {
@@ -2877,7 +2877,7 @@
       ],
       "provenance": {
         "adjustment": "Yahoo BTC-USD close",
-        "as_of": "2026-12-16T07:29:27Z",
+        "as_of": "2026-12-16T18:16:14Z",
         "live": true,
         "source": "Yahoo Finance chart endpoint",
         "symbol": "BTC-USD"
@@ -2890,7 +2890,7 @@
       "color": "#93a8c4",
       "default_hidden": true,
       "freshness": {
-        "age_minutes_at_check": 3329.5,
+        "age_minutes_at_check": 3976.3,
         "as_of": "2026-12-14T00:00:00Z",
         "max_age_minutes": 14400,
         "within_expected_window": true
@@ -3414,9 +3414,9 @@
     }
   ],
   "snapshot": {
-    "benchmark_as_of": "2026-12-16T07:29:27Z",
+    "benchmark_as_of": "2026-12-16T18:16:17Z",
     "benchmark_status": "current_public_sources",
-    "checked_at": "2026-12-16T07:29:32Z",
+    "checked_at": "2026-12-16T18:16:17Z",
     "delay_notice": "Best-effort public data and workflow runs can be delayed beyond 15 minutes. FRED generally updates once per business day; each series retains its own as-of time.",
     "failed_sources": [],
     "fund_as_of": "2025-09-30",
