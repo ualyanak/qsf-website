@@ -1,7 +1,7 @@
 {
   "demo": true,
   "failures": [],
-  "generated_at": "2026-12-23T03:14:27Z",
+  "generated_at": "2026-12-23T10:15:48Z",
   "missing": [],
   "quotes": {
     "BULL": {
@@ -29,7 +29,7 @@
       "source": "Automatic Black-Scholes estimate from delayed BULL; not an option-market quote",
       "underlying_price": 3.95,
       "underlying_symbol": "BULL",
-      "valuation_as_of": "2026-12-23T03:14:27Z"
+      "valuation_as_of": "2026-12-23T10:15:48Z"
     },
     "BULL_P10_JAN2027": {
       "as_of": "2026-12-22T21:00:00Z",
@@ -44,13 +44,13 @@
       "option_symbols": [
         "BULL270115P00010000"
       ],
-      "price": 6.024017,
+      "price": 6.024337,
       "quality": "model_delayed",
       "risk_free_rate": 0.04,
       "source": "Automatic Black-Scholes estimate from delayed BULL; not an option-market quote",
       "underlying_price": 3.95,
       "underlying_symbol": "BULL",
-      "valuation_as_of": "2026-12-23T03:14:27Z"
+      "valuation_as_of": "2026-12-23T10:15:48Z"
     },
     "IBM": {
       "as_of": "2026-12-22T21:00:00Z",
@@ -77,13 +77,13 @@
       "option_symbols": [
         "INFQ270115C00010000"
       ],
-      "price": 0.499795,
+      "price": 0.495388,
       "quality": "model_delayed",
       "risk_free_rate": 0.04,
       "source": "Automatic Black-Scholes estimate from delayed INFQ; not an option-market quote",
       "underlying_price": 9.47,
       "underlying_symbol": "INFQ",
-      "valuation_as_of": "2026-12-23T03:14:27Z"
+      "valuation_as_of": "2026-12-23T10:15:48Z"
     },
     "INFQ_C10_C17_5_20270115": {
       "as_of": "2026-12-22T21:00:00Z",
@@ -99,13 +99,13 @@
         "INFQ270115C00010000",
         "INFQ270115C00017500"
       ],
-      "price": 0.97081,
+      "price": 0.964734,
       "quality": "model_delayed",
       "risk_free_rate": 0.04,
       "source": "Automatic Black-Scholes estimate from delayed INFQ; not an option-market quote",
       "underlying_price": 9.47,
       "underlying_symbol": "INFQ",
-      "valuation_as_of": "2026-12-23T03:14:27Z"
+      "valuation_as_of": "2026-12-23T10:15:48Z"
     },
     "INFQ_C12_5_20270115": {
       "as_of": "2026-12-22T21:00:00Z",
@@ -120,13 +120,13 @@
       "option_symbols": [
         "INFQ270115C00012500"
       ],
-      "price": 0.074351,
+      "price": 0.072439,
       "quality": "model_delayed",
       "risk_free_rate": 0.04,
       "source": "Automatic Black-Scholes estimate from delayed INFQ; not an option-market quote",
       "underlying_price": 9.47,
       "underlying_symbol": "INFQ",
-      "valuation_as_of": "2026-12-23T03:14:27Z"
+      "valuation_as_of": "2026-12-23T10:15:48Z"
     },
     "INFQ_C25_20270115": {
       "as_of": "2026-12-22T21:00:00Z",
@@ -141,13 +141,13 @@
       "option_symbols": [
         "INFQ270115C00025000"
       ],
-      "price": 0.001797,
+      "price": 0.00167,
       "quality": "model_delayed",
       "risk_free_rate": 0.04,
       "source": "Automatic Black-Scholes estimate from delayed INFQ; not an option-market quote",
       "underlying_price": 9.47,
       "underlying_symbol": "INFQ",
-      "valuation_as_of": "2026-12-23T03:14:27Z"
+      "valuation_as_of": "2026-12-23T10:15:48Z"
     },
     "INFQ_C7_5_C15_20270617": {
       "as_of": "2026-12-22T21:00:00Z",
@@ -163,13 +163,13 @@
         "INFQ270617C00007500",
         "INFQ270617C00015000"
       ],
-      "price": 2.270258,
+      "price": 2.270483,
       "quality": "model_delayed",
       "risk_free_rate": 0.04,
       "source": "Automatic Black-Scholes estimate from delayed INFQ; not an option-market quote",
       "underlying_price": 9.47,
       "underlying_symbol": "INFQ",
-      "valuation_as_of": "2026-12-23T03:14:27Z"
+      "valuation_as_of": "2026-12-23T10:15:48Z"
     },
     "IVR": {
       "as_of": "2026-12-22T21:00:00Z",
